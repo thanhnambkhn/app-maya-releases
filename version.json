@@ -1,7 +1,7 @@
 {
- "versionCode": 13,
- "versionName": "0.7.3",
- "file": "Maya-0.7.3.apk",
- "sha256": "2983f399b9d33c0b7e47f2eeafe797bec632dbf0f6aae5a0321bb4511b77db77",
- "notes": "Cài đặt gọn hơn: chữ nhỏ hơn, dòng sát hơn. Kiểm tra bản mới đã chạy được và nói đúng lý do khi chưa có bản mới hay mất mạng."
+ "versionCode": 14,
+ "versionName": "0.7.4",
+ "file": "Maya-0.7.4.apk",
+ "sha256": "92d9105d055bc8c5f91c045dd1aa3e0e9363d00a69cbffeea2f145d6d35b8a74",
+ "notes": "Icon app mới: sáng và nổi bật hơn."
 }
