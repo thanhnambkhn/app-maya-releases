@@ -1,7 +1,7 @@
 {
- "versionCode": 15,
- "versionName": "0.7.5",
- "file": "Maya-0.7.5.apk",
- "sha256": "0459239d0c2546a5eb99279082b67a09729e6c5f0ac1799c29e263abd47869f4",
- "notes": "Màn Trò chuyện: Maya luôn ở đó, lớn và sáng, nghiêng về phía anh khi anh gõ. Chạm vào lời Maya để xem nghĩa và nghe lại. Sửa lỗi chào sai buổi."
+ "versionCode": 16,
+ "versionName": "0.7.6",
+ "file": "Maya-0.7.6.apk",
+ "sha256": "d6427fbbfac95855bebadff8726b75e14cd42ec08e94beff01b4478f0c53215d",
+ "notes": "Màn Trò chuyện gọn hơn: mỗi tin có giờ, chạm loa để nghe, bấm giữ để sao chép, sửa hoặc xóa. Sửa tin mới nhất thì Maya trả lời lại."
 }
