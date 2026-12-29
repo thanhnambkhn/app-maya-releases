@@ -1,7 +1,7 @@
 {
- "versionCode": 17,
- "versionName": "0.7.7",
- "file": "Maya-0.7.7.apk",
- "sha256": "686faf1d53ebec30cd9a81a9fff602bd6dbe92e96008ab69b78d306b08cb78fb",
- "notes": "Màn gọi mới: chạm để hiện hoặc ẩn phụ đề, có nút tắt mic, vuốt lên để xem và nghe lại câu Maya vừa nói. Maya hát và kể đủ số chuyện khi được nhờ. Bầu trời sau Maya đổi theo giờ, thời tiết và ngày lễ. Cài đặt có thêm So giọng ba mẫu AI."
+ "versionCode": 19,
+ "versionName": "0.7.9",
+ "file": "Maya-0.7.9.apk",
+ "sha256": "cd92555b742367600af8ce13cfa0a8eca8407937fc5dc7e2fe4f906274f446bc",
+ "notes": "Bấm nghe là có tiếng, chạm chữ trong Trò chuyện thì Maya đọc. Màn tổng kết sau mỗi cuộc gọi. Sổ cụm báo đúng cụm sắp quên, ít cụm thừa. Icon mới rõ nét hơn. Tải được nhật ký lỗi về máy. Maya kể chuyện đời thường, chữ lời anh nói ở lại để kịp đọc."
 }
