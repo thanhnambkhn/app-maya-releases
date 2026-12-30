@@ -1,7 +1,7 @@
 {
- "versionCode": 19,
- "versionName": "0.7.9",
- "file": "Maya-0.7.9.apk",
- "sha256": "cd92555b742367600af8ce13cfa0a8eca8407937fc5dc7e2fe4f906274f446bc",
- "notes": "Bấm nghe là có tiếng, chạm chữ trong Trò chuyện thì Maya đọc. Màn tổng kết sau mỗi cuộc gọi. Sổ cụm báo đúng cụm sắp quên, ít cụm thừa. Icon mới rõ nét hơn. Tải được nhật ký lỗi về máy. Maya kể chuyện đời thường, chữ lời anh nói ở lại để kịp đọc."
+ "versionCode": 20,
+ "versionName": "0.7.10",
+ "file": "Maya-0.7.10.apk",
+ "sha256": "25f64dedccbf2ba9dda17acf70a9b7a584d0c922d5ccf6d6d53d6f94fdccdb8f",
+ "notes": "Google quá tải thì Maya tự thử lại và đổi mẫu, không bắt anh chờ hay chạm lại; báo rõ là quá tải, hết lượt hay mất mạng. Đỡ tốn lượt giọng đọc. Nhấn giữ câu mở lời của Maya để xem nghĩa. Chữ đổi màu theo lời Maya đọc. Ánh sáng trong lõi Maya khi nói."
 }
