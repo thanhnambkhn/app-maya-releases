@@ -1,7 +1,7 @@
 {
- "versionCode": 27,
- "versionName": "0.7.17",
- "file": "Maya-0.7.17.apk",
- "sha256": "f0dec5507e88df950254e9a8ec71335ff746ee65f26f23744ee08fe6f4be2296",
- "notes": "Bản thử: bấm Cài bản mới một lần là đủ. Cài xong có thông báo để mở lại, vào app thấy dòng \"Đã lên bản\". Có cả phần tâm trạng mỗi ngày của Maya từ 0.7.16."
+ "versionCode": 31,
+ "versionName": "0.7.21",
+ "file": "Maya-0.7.21.apk",
+ "sha256": "bb278f50f11947713b448032b5ad0d8599fdfeb67ffd8b772783095abb855d4b",
+ "notes": "Đang gọi mà bí từ thì chạm Gợi ý cho anh để thấy nửa câu rồi tự nói nốt, hoặc gõ ý của mình để có một câu mà nói. Nhại theo Maya ngay trong cuộc gọi. Hàng nút gọi gọn lại, bỏ khối gợi ý cụm. Màn Tuần này của anh đọc bằng giọng máy, chữ đổi cam theo từng từ, có phiên âm."
 }
