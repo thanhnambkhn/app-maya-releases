@@ -1,7 +1,7 @@
 {
- "versionCode": 25,
- "versionName": "0.7.15",
- "file": "Maya-0.7.15.apk",
- "sha256": "bb1a61f5599c6488b8b47a861812889a7b5d0ee94408e3151be05a329adae8d7",
- "notes": "Sau cuộc gọi Maya soi kỹ tới 6 chỗ, câu dễ gây hiểu nhầm lên trước, máy nghe nhầm thì báo được. Câu đã sửa được Maya khéo dẫn lại ở cuộc sau. Dấu + có Tuần này của anh. Maya nhắc học theo giờ và chuyện của anh. Ôn cụm có bối cảnh, 3 cụm mỗi ngày. Nhiều nút đổi thành icon nét mảnh. Đỡ hết lượt giọng đọc hơn."
+ "versionCode": 27,
+ "versionName": "0.7.17",
+ "file": "Maya-0.7.17.apk",
+ "sha256": "f0dec5507e88df950254e9a8ec71335ff746ee65f26f23744ee08fe6f4be2296",
+ "notes": "Bản thử: bấm Cài bản mới một lần là đủ. Cài xong có thông báo để mở lại, vào app thấy dòng \"Đã lên bản\". Có cả phần tâm trạng mỗi ngày của Maya từ 0.7.16."
 }
