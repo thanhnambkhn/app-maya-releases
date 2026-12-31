@@ -1,7 +1,7 @@
 {
- "versionCode": 38,
- "versionName": "0.8.5",
- "file": "Maya-0.8.5.apk",
- "sha256": "72e0421f8b2fe3b0293d6bf68135eed4eed4353469bf39bab1799e5ba70369bb",
- "notes": "Luyện từ nghe không ra: trong giờ Gia sư, nhắc lại câu xong thì cả câu hiện ra, anh chạm từ mình không nghe được. Anh đọc trước, so với tiếng Maya, rồi bắt lại từ đó trong ba câu mới, ba giọng khác nhau. Nhấn giữ từ để xem nghĩa, từ tự vào Sổ cụm."
+ "versionCode": 39,
+ "versionName": "0.8.6",
+ "file": "Maya-0.8.6.apk",
+ "sha256": "5c7aa4ff6f0e510205a865408cbee201f6349ac02aa7d496aac41df1709ad89c",
+ "notes": "Bài nhắc lại của Gia sư: làm lại thì có chữ câu gốc, có nút Nghe lại, và lần nào cũng có tiếng. Màn kết quả xếp lại từ trên xuống: câu gốc và tiếng Maya, lời anh và tiếng anh, rồi nhận xét. Từ máy không nghe thấy tô cam ngay trong câu gốc."
 }
