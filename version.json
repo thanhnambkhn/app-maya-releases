@@ -1,7 +1,7 @@
 {
- "versionCode": 31,
- "versionName": "0.7.21",
- "file": "Maya-0.7.21.apk",
- "sha256": "bb278f50f11947713b448032b5ad0d8599fdfeb67ffd8b772783095abb855d4b",
- "notes": "Đang gọi mà bí từ thì chạm Gợi ý cho anh để thấy nửa câu rồi tự nói nốt, hoặc gõ ý của mình để có một câu mà nói. Nhại theo Maya ngay trong cuộc gọi. Hàng nút gọi gọn lại, bỏ khối gợi ý cụm. Màn Tuần này của anh đọc bằng giọng máy, chữ đổi cam theo từng từ, có phiên âm."
+ "versionCode": 34,
+ "versionName": "0.8.1",
+ "file": "Maya-0.8.1.apk",
+ "sha256": "0799d9e616883772bc8ff012d9b4bf12b1f9034ddf822a77f4ab158bf3a52873",
+ "notes": "Thêm Gia sư trong cuộc gọi: bấm biểu tượng sách mở. Mỗi buổi khoảng 5 phút, ba bài, sửa từ và phát âm, cụm mới vào Sổ cụm. Maya cười và ậm ừ theo tâm trạng. Giờ nhắc ôn không còn bị nhảy khi mở app. Ôn nhanh ghi rõ tình huống và ai hỏi. Kiểm tra bản mới chỉ báo, bấm Cập nhật mới tải."
 }
