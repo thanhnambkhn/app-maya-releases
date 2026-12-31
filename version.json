@@ -1,7 +1,7 @@
 {
- "versionCode": 37,
- "versionName": "0.8.4",
- "file": "Maya-0.8.4.apk",
- "sha256": "98d484706b461559cdb71b9af82dcd7b23d26fca584cc5847001adbbf32fd737",
- "notes": "Chạm câu của Maya là nghe nhanh hơn: tải ngầm câu trang chủ, và phát ngay khi tiếng về. Câu có chữ Google chép lệch được giữ trong máy (50 câu gần nhất) để anh nghe lại, ở Cài đặt, Dữ liệu và hỗ trợ. Bấm Cập nhật thì tải rồi mở trình cài của máy. Hai tin nhắc ôn liền nhau không trùng giờ."
+ "versionCode": 38,
+ "versionName": "0.8.5",
+ "file": "Maya-0.8.5.apk",
+ "sha256": "72e0421f8b2fe3b0293d6bf68135eed4eed4353469bf39bab1799e5ba70369bb",
+ "notes": "Luyện từ nghe không ra: trong giờ Gia sư, nhắc lại câu xong thì cả câu hiện ra, anh chạm từ mình không nghe được. Anh đọc trước, so với tiếng Maya, rồi bắt lại từ đó trong ba câu mới, ba giọng khác nhau. Nhấn giữ từ để xem nghĩa, từ tự vào Sổ cụm."
 }
