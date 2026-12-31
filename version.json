@@ -1,7 +1,7 @@
 {
- "versionCode": 34,
- "versionName": "0.8.1",
- "file": "Maya-0.8.1.apk",
- "sha256": "0799d9e616883772bc8ff012d9b4bf12b1f9034ddf822a77f4ab158bf3a52873",
- "notes": "Thêm Gia sư trong cuộc gọi: bấm biểu tượng sách mở. Mỗi buổi khoảng 5 phút, ba bài, sửa từ và phát âm, cụm mới vào Sổ cụm. Maya cười và ậm ừ theo tâm trạng. Giờ nhắc ôn không còn bị nhảy khi mở app. Ôn nhanh ghi rõ tình huống và ai hỏi. Kiểm tra bản mới chỉ báo, bấm Cập nhật mới tải."
+ "versionCode": 37,
+ "versionName": "0.8.4",
+ "file": "Maya-0.8.4.apk",
+ "sha256": "98d484706b461559cdb71b9af82dcd7b23d26fca584cc5847001adbbf32fd737",
+ "notes": "Chạm câu của Maya là nghe nhanh hơn: tải ngầm câu trang chủ, và phát ngay khi tiếng về. Câu có chữ Google chép lệch được giữ trong máy (50 câu gần nhất) để anh nghe lại, ở Cài đặt, Dữ liệu và hỗ trợ. Bấm Cập nhật thì tải rồi mở trình cài của máy. Hai tin nhắc ôn liền nhau không trùng giờ."
 }
