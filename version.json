@@ -1,7 +1,7 @@
 {
- "versionCode": 39,
- "versionName": "0.8.6",
- "file": "Maya-0.8.6.apk",
- "sha256": "5c7aa4ff6f0e510205a865408cbee201f6349ac02aa7d496aac41df1709ad89c",
- "notes": "Bài nhắc lại của Gia sư: làm lại thì có chữ câu gốc, có nút Nghe lại, và lần nào cũng có tiếng. Màn kết quả xếp lại từ trên xuống: câu gốc và tiếng Maya, lời anh và tiếng anh, rồi nhận xét. Từ máy không nghe thấy tô cam ngay trong câu gốc."
+ "versionCode": 41,
+ "versionName": "0.8.8",
+ "file": "Maya-0.8.8.apk",
+ "sha256": "966a0cc5211e14a74162a78cbf928e0ee4407963edbc39236b7aeac5254c4c12",
+ "notes": "Nghe Maya kể: chuyện ngắn và dễ hơn, nghĩa tiếng Việt tự hiện dưới câu em đang nói, chậm hơn một nhịp. Icon góc phải bật, tắt tiếng Việt. Icon góc trái để nghe lại từ đầu, lúc đó tiếng Việt ẩn sẵn. Các câu cách nhau rõ hơn. Em chuẩn bị sẵn cả chuyện trước khi kể, và tự đổi giọng đọc khác khi Google lỗi."
 }
