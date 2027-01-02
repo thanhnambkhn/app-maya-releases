@@ -1,7 +1,7 @@
 {
- "versionCode": 41,
- "versionName": "0.8.8",
- "file": "Maya-0.8.8.apk",
- "sha256": "966a0cc5211e14a74162a78cbf928e0ee4407963edbc39236b7aeac5254c4c12",
- "notes": "Nghe Maya kể: chuyện ngắn và dễ hơn, nghĩa tiếng Việt tự hiện dưới câu em đang nói, chậm hơn một nhịp. Icon góc phải bật, tắt tiếng Việt. Icon góc trái để nghe lại từ đầu, lúc đó tiếng Việt ẩn sẵn. Các câu cách nhau rõ hơn. Em chuẩn bị sẵn cả chuyện trước khi kể, và tự đổi giọng đọc khác khi Google lỗi."
+ "versionCode": 50,
+ "versionName": "1.4.0",
+ "file": "Maya-1.4.0.apk",
+ "sha256": "16afda03ba742d21cad439562ec037b2dad762cad38740289340dfcc5da3ec6f",
+ "notes": "Maya 1.4: Ôn nhanh có 20 khung câu, mỗi lần gặp một tình huống khác, khó dần; nút gọn hơn, Maya luôn ở bên kể cả khi gõ. Đôi khi cô ấy rủ anh chơi một phút lúc gọi. Rời app rồi quay lại thì vẫn ở đúng màn, cuộc gọi cũng nói tiếp được."
 }
